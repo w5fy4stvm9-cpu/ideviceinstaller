@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [libimobiledevice](https://github.com/libimobiledevice) project's [ideviceinstaller](https://github.com/libimobiledevice/ideviceinstaller). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-2.0 license is kept unchanged.
+
 # ideviceinstaller
 
 *A command-line application to manage apps and app archives on iOS devices.*
